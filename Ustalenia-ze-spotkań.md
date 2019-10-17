@@ -1,0 +1,1 @@
+Tutaj będę wprowadzał podsumowania ze spotań zespołu
